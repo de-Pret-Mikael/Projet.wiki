@@ -38,12 +38,12 @@ Aucune
 ### Demandes fonctionnelles
 Il est demandé de créer un jeu où il application qui peut entièrement être utilisé en console. Mais on le souhaite celle-ci peut aussi être faite pour pouvoir être utiliser avec une interface graphique.
 Ce programme doit répondre à certain critère.
--          Être jouable en console
--          Être écrit en langages python
--          Être correctement structuré
-- 		  Déplacement (droite,gauche.bas.haut)
-- 		  possibilité de récuperer des items
-- 		   combat contre des mobs 
+- Être jouable en console
+- Être écrit en langages python
+- Être correctement structuré
+- Déplacement (droite,gauche.bas.haut)
+- de récuperer des items
+- contre des mobs 
 - labyrinthe a psr étage
 - labyrinthe cacher si pas explore 
 - différent héro avec des pouvoirs différents
